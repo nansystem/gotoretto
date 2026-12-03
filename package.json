@@ -18,8 +18,8 @@
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",
-    "@astrojs/vercel": "11.0.17",
-    "astro": "^7.4.4"
+    "@astrojs/vercel": "11.0.22",
+    "astro": "^7.4.13"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
